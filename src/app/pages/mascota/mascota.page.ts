@@ -44,4 +44,4 @@ export class MascotaPage {
     this.registros.push(this.formulario.value);
     this.formulario.reset();
   }
-}
+} 

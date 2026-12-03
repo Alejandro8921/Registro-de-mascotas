@@ -1,5 +1,0 @@
-Requisitos: Node.js 20
-
-1. npm install
-2. npm start
-3. Abrir la consola del navegador con F12
